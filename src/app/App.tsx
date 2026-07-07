@@ -28,7 +28,7 @@ import andersonPhoto from "@/imports/ChatGPT_Image_5_de_jul._de_2026__22_31_09.p
 const WHATSAPP_NUMBER = "5511997508989";
 
 const WHATSAPP_MESSAGE = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-  "Olá, Anderson! Tudo bem? Encontrei seu site e gostaria de agendar uma consulta. Gostaria de saber os horários disponíveis e como funciona o atendimento."
+  "Olá, Anderson! Tudo bem? Gostaria de agendar uma consulta e saber mais sobre o atendimento."
 )}`;
 
 // ── Ψ Symbol SVG ────────────────────────────────────────────────
